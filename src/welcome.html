@@ -1,0 +1,64 @@
+<style>
+#intro{--mint:#cafa89;position:fixed;inset:0;z-index:30;isolation:isolate;background:#071e20;color:#f7f9ef;overflow:auto;touch-action:pan-y;font-family:Arial,sans-serif}
+#intro:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#071e20 0%,#071e20 24%,#071e20e6 33%,#071e2010 68%,transparent),linear-gradient(0deg,#031817d9,transparent 40%,#03181722 80%,#03181766)}
+#campusStill{position:absolute;inset:0 0 0 auto;width:79%;height:100%;object-fit:cover;object-position:53% 50%;z-index:-2}
+#shell{display:flex;flex-direction:column;min-height:100dvh;padding:clamp(22px,5vh,56px) 6.3vw;gap:26px}
+#intro header,#intro footer,.wordmark,#photoBar,.locationTitle{display:flex;align-items:center;justify-content:space-between;gap:12px}
+#intro .wordmark{font-weight:800;letter-spacing:-1.3px;font-size:26px;gap:9px}
+.wordmark em{font-style:normal;color:var(--mint)}
+#intro .circleBtn{display:grid;place-items:center;width:42px;height:42px;flex:none;border-radius:50%;border:1px solid #fff6;background:#03191652;color:#fff;padding:8px;backdrop-filter:blur(8px)}
+#intro main{width:min(360px,100%);margin:auto 0;padding:12px 0}
+#intro h1{font-size:clamp(40px,4.1vw,68px);font-weight:650;letter-spacing:-.055em;line-height:1.01;margin:14px 0 24px}
+#intro h1 span{color:var(--mint)}
+#intro .eyebrow{font-size:11px;letter-spacing:2px;font-weight:bold;color:var(--mint);text-transform:uppercase}
+#intro input,#intro select{background:#142e30df;border:1px solid #e2fff43b;height:49px;border-radius:10px;font-size:15px;outline:none;margin:8px 0 17px;font-weight:400;color-scheme:dark;display:block;min-width:0}
+#intro input:focus,#intro select:focus{border-color:var(--mint)}
+#intro input::placeholder{color:#b7c9c6}
+#intro label{font-size:13px;font-weight:600;display:block}
+#intro p{font-size:13px;color:#c1d7d0;margin:7px 0 16px}
+#intro button{font-size:14px;display:flex;align-items:center;justify-content:center;gap:10px;min-height:42px}
+#intro .cta{background:var(--mint);color:#0a2e26;width:100%;height:51px;margin-top:4px;border-radius:11px;font-size:15px}
+#intro .secondary{background:transparent;border:1px solid #ffffff50;width:100%;height:49px;font-size:15px;margin-top:10px;border-radius:11px}
+#intro .link{background:transparent;color:#cefc9b;padding:0;min-height:24px}
+#intro footer{font-size:12px;color:#ebf4f0;font-weight:600}
+#photoBar{gap:10px}#photoLabel{font-size:16px;margin-right:14px;text-shadow:0 2px 5px #102120}
+#photoNo{color:#cefc9b;letter-spacing:2px;font-size:11px}
+#intro .warning{color:#ffcd91;margin:10px 0}
+#intro .warning:empty{display:none}
+#intro .hint{font-weight:400;font-size:12px;line-height:1.5;color:#cbdbd9;display:flex;align-items:center;gap:6px;margin-top:12px}
+#intro .hint button{background:#ffffff14;padding:6px 10px;min-height:28px;font-size:12px;white-space:nowrap;color:#dcfdbf;border-radius:8px}
+#intro option{color:#fff;background:#142e30}
+#intro form{margin:0}
+#note{z-index:7;pointer-events:none}
+#veil{overflow:auto}
+@media(max-width:800px){#shell{padding:23px 5vw;gap:20px}#intro:before{background:linear-gradient(90deg,#071e20f7,#071e20db 41%,#071e2022),linear-gradient(0deg,#071e20bb,transparent)}#campusStill{width:100%}#intro h1{font-size:40px}#intro footer>span{display:none}#intro main{width:min(335px,100%)}#photoLabel{font-size:13px}#intro footer{justify-content:flex-end}}
+@media(max-width:575px) and (orientation:portrait){#campusStill{height:43vh;width:100%}#intro:before{background:linear-gradient(0deg,#071e20,transparent 58%,#021f1dc9);height:43vh}#intro main{margin:17vh auto 4px;width:100%}#intro h1{font-size:39px;margin:10px 0 20px}#shell{padding:19px 6vw}#intro footer{justify-content:center}#intro .wordmark{font-size:22px}#intro .eyebrow{text-shadow:0 1px 4px #05201b}#intro .hint{font-size:11px}#intro header{position:relative}#tools{max-width:96%;gap:4px}#tools button{font-size:11px;padding:10px 8px}}
+@media(max-height:560px){#intro main{padding:2px 0}#intro h1{font-size:32px;margin:8px 0}#intro h1 br{display:none}#shell{gap:12px}#intro input,#intro select{height:41px;margin:3px 0 8px}#intro .cta,#intro .secondary{height:41px;min-height:0}}
+</style>
+<section id="intro">
+<img id="campusStill" alt="Approved CampusVerse concept of the college entrance">
+<div id="shell">
+<header><div class="wordmark"><svg width="42" height="41" viewBox="0 0 44 42" fill="none" aria-hidden="true"><path fill="#cafa89" d="M1 10 22 1l21 9-21 10zM4 16l7 3v9l8 4v7L4 32zm36 0-7 3v9l-8 4v7l15-7z"/><path fill="#90c472" d="M15 21l7 3 7-3v5l-7 3-7-3z"/></svg><span>Campus<em>Verse</em></span></div>
+<button class="circleBtn" id="expand" aria-label="Fullscreen" title="Fullscreen"><svg viewBox="0 0 24 24" width="20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></button></header>
+<main><div class="eyebrow">R.V.R. &amp; J.C. College of Engineering</div>
+<form id="student">
+<h1>Welcome to <br><span>campus.</span></h1>
+<label>Registration number<input id="reg" required placeholder="Demo registration number" autocomplete="off" maxlength="16"></label>
+<label>Date of birth<input id="dob" type="date" required autocomplete="off"></label>
+<button class="cta" type="submit">Continue as student <svg viewBox="0 0 24 24" width="19" stroke="currentColor" fill="none" stroke-width="2"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button>
+<button type="button" id="guest" class="secondary"><svg viewBox="0 0 24 24" width="19" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="7.5" r="4"/><path d="M4 21a8 7 0 0 1 16 0"/></svg>Explore as guest</button>
+<div class="hint"><button type="button" id="example">Fill demo ID</button><span>Your nickname and game activity are saved by the app.</span></div></form>
+<form id="identity" hidden>
+<h1>Choose your <br><span>identity.</span></h1>
+<p id="who"></p>
+<label>Nickname<input id="alias" required maxlength="20" minlength="2" autocomplete="off" placeholder="Your campus nickname"></label>
+<label>Avatar A · character<select id="look"><option>Upendra</option><option>Kavya</option><option>Ajay</option><option>Meera</option><option>Kiran</option><option>Sneha</option></select></label>
+<label>Outfit<select id="outfit"><option>Indigo</option><option>Amber</option><option>Burgundy</option><option>Teal</option><option>Slate</option><option>Ivory</option></select></label>
+<button id="begin" class="cta" type="submit">Enter campus &nbsp; →</button>
+<button class="secondary" id="back" type="button">Back</button></form>
+<p id="msg" class="warning" role="alert"></p>
+</main>
+<footer><span>Explore. Connect. Collaborate. Create.</span><div id="photoBar"><span id="photoNo">01 / 05</span><span id="photoLabel">Outer entrance</span>
+<button id="prevPhoto" class="circleBtn" aria-label="Previous campus view">←</button><button id="nextPhoto" class="circleBtn" aria-label="Next campus view">→</button></div></footer>
+<div style="text-align:center;font-size:12px;color:#dfeee8">Developed by build.logics_</div>
+</div></section>
